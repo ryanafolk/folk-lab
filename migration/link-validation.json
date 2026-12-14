@@ -1,0 +1,13 @@
+{
+  "markdown_pages": 12,
+  "profiles": 33,
+  "publication_entries": 84,
+  "gallery_images": 61,
+  "asset_bytes_verified": 233,
+  "local_links_checked": 385,
+  "unique_local_targets": 246,
+  "external_links_distinct": 150,
+  "unresolved_local_links": [],
+  "source_references_not_found": {},
+  "test_mode": "Rendered Markdown using Pandoc and checked profile/gallery data and simulated project-base paths; actual Jekyll build tracked separately."
+}

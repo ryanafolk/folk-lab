@@ -1,0 +1,14 @@
+{
+  "jekyll": "3.10.0",
+  "github_pages_gem": "232",
+  "minimal_mistakes": "4.28.1",
+  "project_baseurl": "/folk-lab",
+  "generated_pages": 12,
+  "local_path_references_checked": 421,
+  "member_cards": 33,
+  "gallery_images": 61,
+  "publication_entries": 84,
+  "stylesheet_generated": true,
+  "unresolved_links": [],
+  "test_environment": "Local actual Jekyll build with GitHub repository metadata network access disabled; not published. No visual browser inspection."
+}

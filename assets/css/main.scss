@@ -1,0 +1,44 @@
+---
+search: false
+# Import the genuine Minimal Mistakes stylesheet and add one small lab component.
+---
+@charset "utf-8";
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.lab-people-group { margin: 2.3rem 0; }
+.lab-people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.lab-person {
+  display: grid;
+  grid-template-columns: minmax(90px, 118px) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid $border-color;
+  border-radius: 0.35rem;
+  min-width: 0;
+}
+.lab-person--text { grid-template-columns: minmax(0, 1fr); }
+.lab-person__portrait { display: block; }
+.lab-person__portrait img {
+  display: block; width: 100%; aspect-ratio: 3 / 4;
+  object-fit: cover; border-radius: 0.25rem;
+}
+.lab-person__body { overflow-wrap: anywhere; }
+.lab-person__body h3 { margin: 0 0 0.55rem; font-size: 1.05em; }
+.lab-person__body p { margin: 0 0 0.7rem; font-size: 0.87em; }
+.lab-person__body p:last-child { margin-bottom: 0; }
+.lab-people-group:first-of-type .lab-people-grid { grid-template-columns: minmax(0, 1fr); }
+.lab-recruitment { margin-top: 1rem; padding: 1rem; border-left: 3px solid $primary-color; }
+.lab-recruitment p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .lab-people-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .lab-person { grid-template-columns: 80px minmax(0, 1fr); gap: 0.75rem; }
+  .lab-person--text { grid-template-columns: minmax(0, 1fr); }
+}

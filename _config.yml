@@ -1,0 +1,56 @@
+title: Folk Lab
+description: Plant biodiversity, systematics, and bioinformatics
+locale: en-US
+
+# A native GitHub Pages remote theme, pinned for repeatable builds.
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: mint
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+# GitHub Pages sets the public host and project base path when it builds the site.
+# For local previews, override baseurl with the jekyll serve command if needed.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  people:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+      classes: wide
+      comments: false
+      share: false
+      related: false
+
+search: false
+breadcrumbs: false
+atom_feed:
+  hide: true
+
+footer:
+  links:
+    - label: "iNaturalist"
+      icon: "fas fa-fw fa-leaf"
+      url: https://www.inaturalist.org/observations/ry_folk
+    - label: "Twitter / X"
+      icon: "fab fa-fw fa-twitter-square"
+      url: https://twitter.com/ry_folk
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - migration
+  - vendor
+  - .bundle
+  - .git

@@ -1,0 +1,12 @@
+- id: pi
+  title: PI
+- id: graduate
+  title: Graduate Students
+- id: undergraduate
+  title: Undergraduate Students
+- id: postdoc-alumni
+  title: Alumni — Postdoctoral
+- id: undergrad-alumni
+  title: Alumni — Undergraduate
+- id: visitors
+  title: Visitors

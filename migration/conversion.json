@@ -1,0 +1,32 @@
+{
+  "source_pages": [
+    "media",
+    "projects",
+    "illustrations",
+    "lab-photos",
+    "misc",
+    "illustrations1",
+    "hobbies",
+    "index",
+    "resources",
+    "publications",
+    "members"
+  ],
+  "pages_written": 12,
+  "people": 33,
+  "people_by_group": {
+    "pi": 1,
+    "graduate": 6,
+    "undergraduate": 8,
+    "postdoc-alumni": 1,
+    "undergrad-alumni": 11,
+    "visitors": 6
+  },
+  "asset_count": 233,
+  "gallery_items": {
+    "lab-photos": 27,
+    "illustrations": 14,
+    "illustrations1": 15
+  },
+  "publication_numbered_entries": 84
+}

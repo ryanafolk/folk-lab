@@ -1,0 +1,17 @@
+main:
+  - title: Home
+    url: /
+  - title: Members
+    url: /members.html
+  - title: Projects
+    url: /projects.html
+  - title: Publications
+    url: /publications.html
+  - title: Lab Photos
+    url: /lab-photos.html
+  - title: Media
+    url: /media.html
+  - title: Resources
+    url: /resources.html
+  - title: All Pages
+    url: /archive-index.html

@@ -1,0 +1,29 @@
+<div class="lab-people" markdown="0">
+{% assign ordered_people = site.people | sort: "order" %}
+{% for group in site.data.people_groups %}
+{% assign group_people = ordered_people | where: "group", group.id %}
+{% if group_people.size > 0 %}
+<section class="lab-people-group" aria-labelledby="{{ group.id }}">
+<h2 id="{{ group.id }}">{{ group.title | escape }}</h2>
+<div class="lab-people-grid">
+{% for person in group_people %}
+<article class="lab-person{% unless person.image %} lab-person--text{% endunless %}">
+{% if person.image %}
+<a href="{{ person.image | relative_url }}" class="lab-person__portrait">
+<img src="{{ person.image | relative_url }}" alt="{{ person.title | escape }}" loading="lazy">
+</a>
+{% endif %}
+<div class="lab-person__body">
+<h3>{{ person.title | escape }}</h3>
+{{ person.content | markdownify }}
+</div>
+</article>
+{% endfor %}
+</div>
+{% if group.id == "undergraduate" and page.undergraduate_note %}
+<div class="lab-recruitment">{{ page.undergraduate_note | markdownify }}</div>
+{% endif %}
+</section>
+{% endif %}
+{% endfor %}
+</div>
