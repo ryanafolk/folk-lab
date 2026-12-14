@@ -1,0 +1,17 @@
+{% assign hero_image = page.header.overlay_image | default: page.header.image %}
+<header class="lab-hero{% if page.url == '/' %} lab-hero--home{% endif %}{% unless hero_image %} lab-hero--text-only{% endunless %}">
+  <div class="lab-hero__copy">
+    <h1 id="page-title" class="lab-hero__title" itemprop="headline">{{ page.title | markdownify | strip_html | strip_newlines | escape }}</h1>
+    {% if page.excerpt %}
+      <p class="lab-hero__subtitle">{{ page.excerpt | strip_html | strip_newlines | replace: ' | ', ' · ' | escape }}</p>
+    {% endif %}
+  </div>
+  {% if hero_image %}
+    <figure class="lab-hero__photo">
+      <img src="{{ hero_image | relative_url }}" alt="{{ page.header.image_description | default: '' | escape }}"{% if page.url == '/' %} fetchpriority="high"{% endif %}>
+      {% if page.header.caption %}
+        <figcaption>{{ page.header.caption | markdownify }}</figcaption>
+      {% endif %}
+    </figure>
+  {% endif %}
+</header>

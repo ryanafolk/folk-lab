@@ -1,0 +1,186 @@
+/* Folk Lab: editorial headers and reusable content helpers.
+   Loaded after Minimal Mistakes; edit this file for new custom styling. */
+
+/* --- Editorial page headers ------------------------------------------- */
+.lab-hero {
+  --hero-ink: #173b2e;
+  --hero-paper: #e9efe6;
+  --hero-muted: #355c4c;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  width: calc(100% - 2rem);
+  max-width: 1200px;
+  min-height: 9rem;
+  margin: 1.25rem auto 2.25rem;
+  padding: 0;
+  background: var(--hero-paper);
+  color: var(--hero-ink);
+  border: 1px solid #d8e2d5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.lab-hero--home {
+  min-height: clamp(15rem, 29vw, 21rem);
+}
+
+.lab-hero--text-only {
+  grid-template-columns: 1fr;
+}
+
+.lab-hero__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  min-width: 0;
+}
+
+.lab-hero__title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.9rem, 3.4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  color: var(--hero-ink);
+  overflow-wrap: anywhere;
+}
+
+.lab-hero--home .lab-hero__title {
+  font-size: clamp(3rem, 5.2vw, 4.5rem);
+}
+
+.lab-hero__subtitle {
+  margin: 0.85rem 0 0;
+  max-width: 32ch;
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--hero-muted);
+}
+
+.lab-hero__photo {
+  position: relative;
+  display: block;
+  min-height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #d8e2d5;
+}
+
+.lab-hero__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.lab-hero__photo figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.35rem 0.65rem;
+  background: #173b2e;
+  color: #fff;
+  font-size: 0.72rem;
+}
+
+.lab-hero__photo figcaption p {
+  margin: 0;
+}
+
+.lab-hero__photo figcaption a {
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .lab-hero {
+    grid-template-columns: 1fr;
+    width: calc(100% - 1.5rem);
+    margin: 0.75rem auto 1.5rem;
+  }
+
+  .lab-hero__copy {
+    padding: 1.5rem;
+  }
+
+  .lab-hero__photo {
+    min-height: 0;
+    aspect-ratio: 3 / 1;
+  }
+
+  .lab-hero--home .lab-hero__photo {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* --- Magazine-style square inset -------------------------------------- */
+img.inset {
+  float: right;
+  display: block;
+  width: 32%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0.25rem 0 1rem 1.25rem;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  img.inset {
+    float: none;
+    width: 80%;
+    margin: 1rem auto;
+  }
+}
+
+/* --- Photo galleries (opt-in, not for illustrations) ------------------ */
+figure.photo-grid {
+  justify-content: center;
+  gap: 1rem;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+figure.photo-grid > a,
+figure.photo-grid > img {
+  width: calc((100% - 2rem) / 3);
+  margin: 0;
+}
+
+figure.photo-grid img {
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  figure.photo-grid > a,
+  figure.photo-grid > img {
+    width: calc((100% - 1rem) / 2);
+  }
+}
+
+@media (max-width: 420px) {
+  figure.photo-grid > a,
+  figure.photo-grid > img {
+    width: 100%;
+  }
+}
+
+/* --- Full-width text pages (opt-in) ----------------------------------- */
+.full-width #main > .page {
+  float: none;
+  width: 100%;
+  padding-inline: 0;
+}
