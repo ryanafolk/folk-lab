@@ -9,7 +9,7 @@ header:
   overlay_filter: 0.38
 ---
 
-[![Research image](assets/images/general/wordcloud-1.png)](assets/images/general/wordcloud-1.png)
+[![Research image](assets/images/general/wordcloud-1.png)](assets/images/general/wordcloud-1.png){: .inset}
 
 ## Hybridization deep and shallow in *Heuchera*
 
