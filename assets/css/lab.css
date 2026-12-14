@@ -209,3 +209,13 @@ figure.photo-grid img {
   line-height: 1.5;
   text-wrap: balance;
 }
+.lab-hero__title {
+  font-size: clamp(2.2rem, 4vw, 3.6rem);
+}
+
+.lab-hero--home .lab-hero__title {
+  font-size: clamp(2.8rem, 5.3vw, 4.6rem);
+}
+.lab-hero--home .lab-hero__title::first-letter {
+  font-size: 1.18em;
+}
