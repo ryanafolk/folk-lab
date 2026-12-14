@@ -31,7 +31,7 @@ gallery:
 undergraduate_note: This could also be you! We have many opportunities in the lab for motivated undergraduates who need research experience in the life sciences, including REU positions funded by the National Science Foundation!
 ---
 
-{% include gallery layout="third" %}
+{% include gallery layout="third" class="photo-grid" %}
 
 {% include lab-people.html %}
 
