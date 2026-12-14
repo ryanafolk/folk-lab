@@ -42,7 +42,7 @@ search: false
   .lab-person { grid-template-columns: 80px minmax(0, 1fr); gap: 0.75rem; }
   .lab-person--text { grid-template-columns: minmax(0, 1fr); }
 }
-.news-inset {
+.inset {
   float: right;
   width: 32%;
   max-width: 300px;
@@ -53,7 +53,7 @@ search: false
 }
 
 @media (max-width: 600px) {
-  .news-inset {
+  .inset {
     float: none;
     display: block;
     width: 80%;
