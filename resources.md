@@ -2,7 +2,7 @@
 title: Resources
 layout: single
 permalink: /resources.html
-classes: wide
+classes: wide full-width
 author_profile: false
 header:
   overlay_image: /assets/images/headers/831659608.jpg

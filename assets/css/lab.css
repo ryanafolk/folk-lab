@@ -219,3 +219,7 @@ figure.photo-grid img {
 .lab-hero--home .lab-hero__title::first-letter {
   font-size: 1.18em;
 }
+html {
+  overflow-x: hidden;
+  overflow-x: clip;
+}

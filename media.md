@@ -2,7 +2,7 @@
 title: Media
 layout: single
 permalink: /media.html
-classes: wide
+classes: wide full-width
 author_profile: false
 header:
   overlay_image: /assets/images/headers/1301722749.jpg
