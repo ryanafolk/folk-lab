@@ -184,3 +184,28 @@ figure.photo-grid img {
   width: 100%;
   padding-inline: 0;
 }
+@media (min-width: 821px) {
+  .lab-hero--home {
+    grid-template-columns: 33% 67%;
+    min-height: clamp(10rem, 20vw, 15rem);
+  }
+
+  .lab-hero--home .lab-hero__copy {
+    padding: clamp(1rem, 2vw, 1.6rem);
+  }
+}
+.lab-hero--home .lab-hero__title {
+  font-variant-caps: small-caps;
+  font-size: clamp(2.3rem, 4.2vw, 3.7rem);
+  letter-spacing: 0.015em;
+}
+
+.lab-hero--home .lab-hero__title::first-letter {
+  font-size: 1.15em;
+}
+.lab-hero__subtitle {
+  font-size: 1rem;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+  text-wrap: balance;
+}
