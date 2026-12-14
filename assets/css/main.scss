@@ -86,3 +86,8 @@ figure.photo-grid img {
     width: calc((100% - 1rem) / 2);
   }
 }
+.full-width #main > .page {
+  float: none;
+  width: 100%;
+  padding-inline: 0;
+}
