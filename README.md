@@ -1,6 +1,6 @@
 # Folk Lab — maintainable Markdown website
 
-A migration of the public December 14, 2026 Folk Lab website snapshot into the real **Minimal Mistakes** Jekyll theme, pinned to release 4.28.1. The original page paths are retained, with shared styling, navigation and editable Markdown. Captured uploaded files have been reorganized into image, PDF and audio folders; the old-to-new file map is in `migration/asset-map.csv`.
+A migration of the public December 14, 2026 Folk Lab website snapshot into the real **Minimal Mistakes** Jekyll theme, pinned to release 4.28.1. The original page paths are retained, with shared styling, navigation and editable Markdown. Captured uploaded files have been reorganized into image, PDF and audio folders; the old-to-new file map is in `migration/asset-map.csv`. This migration was prepared with the help of ChatGPT 6.2.
 
 ## Deploy to GitHub Pages
 
