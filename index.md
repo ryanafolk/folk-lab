@@ -12,13 +12,13 @@ excerpt: Plant biodiversity | Systematics | Bioinformatics
 
 We use genomic and bioinformatic techniques to document the origins of plant diversity from evolutionary and ecological perspectives. We use a variety of plant groups and habitats, but our favorites are rock-dwelling saxifrages. All the work we do takes place in a museum context and uses and generates specimens that document plant diversity in space and time. We are based in the Department of Biological Sciences, Mississippi State University, and the University's herbarium MISSA.
 
-[![Lab photograph](assets/images/general/dex-candidacy-12-4-24.jpg)](assets/images/general/dex-candidacy-12-4-24.jpg)
+[![Lab photograph](assets/images/general/dex-candidacy-12-4-24.jpg)](assets/images/general/dex-candidacy-12-4-24.jpg){: .align-center style="width: 65%;"}
 
 [![Lab image](assets/images/general/screen-shot-2019-08-22-at-4-37-18-pm_orig.png)](assets/images/general/screen-shot-2019-08-22-at-4-37-18-pm_orig.png)
 
 ## News
 
-[![Fieldwork photograph](assets/images/general/600286857-4279522405655729-7096928422628478710-n-cropped.jpg)](assets/images/general/600286857-4279522405655729-7096928422628478710-n-cropped.jpg)
+![Fieldwork photograph](assets/images/general/600286857-4279522405655729-7096928422628478710-n-cropped.jpg){: .inset}
 
 **8/17/26**—The whole lab moved to Purdue University! Slowly we will update this space.
 
