@@ -2,7 +2,7 @@
 title: Publications
 layout: single
 permalink: /publications.html
-classes: wide
+classes: wide full-width
 author_profile: false
 header:
   overlay_image: /assets/images/headers/673902788.jpg
