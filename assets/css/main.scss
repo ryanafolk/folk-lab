@@ -60,3 +60,29 @@ search: false
     margin: 1rem auto;
   }
 }
+figure.photo-grid {
+  justify-content: center;
+  gap: 1rem;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+figure.photo-grid > a,
+figure.photo-grid > img {
+  width: calc((100% - 2rem) / 3);
+  margin: 0;
+}
+
+figure.photo-grid img {
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  figure.photo-grid > a,
+  figure.photo-grid > img {
+    width: calc((100% - 1rem) / 2);
+  }
+}
